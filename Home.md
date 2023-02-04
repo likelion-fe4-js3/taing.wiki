@@ -14,6 +14,6 @@
 
 
 ## 그라운드 룰
-- commit convention
-- code convention
-- git flow branch 전략 
+- [code convention](https://github.com/likelion-fe4-js3/taing/wiki/%EC%BD%94%EB%93%9C%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [commit convention](https://github.com/likelion-fe4-js3/taing/wiki/%EC%BD%94%EB%93%9C%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [git flow branch(forking work flow) 전략](https://gmlwjd9405.github.io/2017/10/28/how-to-collaborate-on-GitHub-2.html)
