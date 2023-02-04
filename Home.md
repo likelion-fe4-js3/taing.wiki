@@ -6,6 +6,7 @@
 * LAB3팀 구성원 
 
 ## 프로젝트 Backlog
+[프로젝트 목표사항](https://github.com/likelion-fe4-js3/taing/wiki/%EB%AA%A9%ED%91%9C%EC%82%AC%ED%95%AD)
 
 ## 데일리 스크럼 
 
