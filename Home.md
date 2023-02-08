@@ -16,8 +16,9 @@
 [Backlog](https://docs.google.com/spreadsheets/d/e/2PACX-1vR99x5JIf4Sa5inwZA2KM5-c5RevLf64qQ5upc4r3uJBN-QnZRd1-0ei0RatEWIIlDbAgSpgHrN_JKj/pubhtml?gid=2040649187&single=true)
 
 ## 데일리 스크럼 
-|||||1월 27일|
+|월|화|수|목|금|
 |---|---|---|---|---|
+|||||[1월 27일](https://github.com/likelion-fe4-js3/taing/wiki/1%EC%9B%94-27%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)|
 |1월 30일|1월 31일|2월 1일|2월 2일|2월 3일|
 |2월 6일|2월 7일|2월 8일|||
 
