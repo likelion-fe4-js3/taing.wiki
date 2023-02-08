@@ -1,4 +1,4 @@
-멋쟁이 사자처럼 4기 Vanilla Project LAB3팀 <조이름> 입니다! 
+멋쟁이 사자처럼 4기 Vanilla Project LAB3팀 <상부3조> 입니다! 
 
 ## 소개
 * 프로젝트명: TAING (반응형 OTT 웹 만들기)
@@ -19,7 +19,7 @@
 |월|화|수|목|금|
 |---|---|---|---|---|
 |||||[1월 27일](https://github.com/likelion-fe4-js3/taing/wiki/1%EC%9B%94-27%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)|
-|1월 30일|1월 31일|2월 1일|2월 2일|2월 3일|
+|[1월 30일](https://github.com/likelion-fe4-js3/taing/wiki/1%EC%9B%94-30%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)|1월 31일|2월 1일|2월 2일|2월 3일|
 |2월 6일|2월 7일|2월 8일|||
 
 ## 그라운드 룰
