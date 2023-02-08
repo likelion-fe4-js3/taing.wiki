@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/likelion-fe4-js3/taing/wiki">🏠 Home<h1>
+<h1><a href="https://github.com/likelion-fe4-js3/taing/wiki">🏠 Home</h1>
 <ul>
 <h2>🎯 목표 및 Backlog</h2>
 <li><a href="https://github.com/likelion-fe4-js3/taing/wiki/%EB%AA%A9%ED%91%9C%EC%82%AC%ED%95%AD">코드컨벤션</a></li>
@@ -6,6 +6,8 @@
 </ul>
 <ul>
 <h2>💬 데일리 스크럼</h2>
+<details>
+<summary>날짜별</summary>
 <li><a href="#">1월 27일</a></li>
 <li><a href="#">1월 30일</a></li>
 <li><a href="#">1월 31일</a></li>
@@ -15,6 +17,7 @@
 <li><a href="#">2월 6일</a></li>
 <li><a href="#">2월 7일</a></li>
 <li><a href="#">2월 8일</a></li>
+</details>
 </ul>
 <ul>
 <h2>📝 Ground Rule</h2>
