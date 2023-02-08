@@ -1,7 +1,7 @@
-| Head |  | Body |  | Footer |  |
-| --- | --- | --- | --- | --- | --- |
-| [type] | 공백 |  Description | 공백 | #Related Issue |  |
-|  [feat] | 공백 |  A기능 추가 | 공백 | #10 |  |
+| Head |  | Body |  | Footer |
+| --- | --- | --- | --- | --- |
+| [type] | 공백 |  Description | 공백 | #Related Issue |
+|  [feat] | 공백 |  A기능 추가 | 공백 | #10 |
 
 → 결과 :  **[feat] A기능 추가 #10**
 
