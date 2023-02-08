@@ -7,7 +7,7 @@
 
 | [조정현(팀장)](https://github.com/hardy-is-cat) | [김나희](https://github.com/nahee09) | [김종엽](https://github.com/PracticeKJY) | [변진상](https://github.com/Byeonjin) | [이연주](https://github.com/joo1215) |
 | :---: | :---: | :---: | :---: | :---: |
-| 사진 | 사진 | 사진 | 사진 | 사진 |
+|<img src="https://user-images.githubusercontent.com/76080643/217431399-3c93c736-6be3-46bd-9914-6e205ffc7473.jpg" width="300">|<img src="https://user-images.githubusercontent.com/76080643/217433745-699eda2f-fc80-41ec-84e8-b6dd0c703ac7.jpg" width="300">|<img src="https://user-images.githubusercontent.com/76080643/217432614-4c9ab9b6-b6e8-4b3d-9324-9ea6882f484c.JPG" width="300">|<img src="https://user-images.githubusercontent.com/76080643/217434423-c2c92244-4ccf-4d69-8bf3-64ad97f76ab5.png" width="300">|<img src="https://user-images.githubusercontent.com/76080643/217439981-a52c8bb1-cb17-463f-b1f7-a2e04bbd1e0f.jpg" width="300">|
 
 
 ## 프로젝트 Backlog
