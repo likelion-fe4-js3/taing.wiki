@@ -1,7 +1,7 @@
 <h1><a href="https://github.com/likelion-fe4-js3/taing/wiki">🏠 Home</h1>
 <ul>
 <h2>🎯 목표 및 Backlog</h2>
-<li><a href="https://github.com/likelion-fe4-js3/taing/wiki/%EB%AA%A9%ED%91%9C%EC%82%AC%ED%95%AD">코드컨벤션</a></li>
+<li><a href="https://github.com/likelion-fe4-js3/taing/wiki/%EB%AA%A9%ED%91%9C%EC%82%AC%ED%95%AD">목표사항</a></li>
 <li><a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vR99x5JIf4Sa5inwZA2KM5-c5RevLf64qQ5upc4r3uJBN-QnZRd1-0ei0RatEWIIlDbAgSpgHrN_JKj/pubhtml?gid=2040649187&single=true">Backlog</a></li>
 </ul>
 <ul>
