@@ -20,7 +20,7 @@
 |---|---|---|---|---|
 |||||[1월 27일](https://github.com/likelion-fe4-js3/taing/wiki/1%EC%9B%94-27%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)|
 |[1월 30일](https://github.com/likelion-fe4-js3/taing/wiki/1%EC%9B%94-30%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)|[1월 31일](https://github.com/likelion-fe4-js3/taing/wiki/1%EC%9B%94-31%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[2월 1일](https://github.com/likelion-fe4-js3/taing/wiki/2%EC%9B%94-1%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[2월 2일](https://github.com/likelion-fe4-js3/taing/wiki/2%EC%9B%94-2%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[2월 3일](https://github.com/likelion-fe4-js3/taing/wiki/2%EC%9B%94-3%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|
-|2월 6일|2월 7일|2월 8일|||
+|[2월 6일](https://github.com/likelion-fe4-js3/taing/wiki/2%EC%9B%94-6%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[2월 7일](https://github.com/likelion-fe4-js3/taing/wiki/2%EC%9B%94-7%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[2월 8일](https://github.com/likelion-fe4-js3/taing/wiki/2%EC%9B%94-8%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|||
 
 ## 그라운드 룰
 - [code convention](https://github.com/likelion-fe4-js3/taing/wiki/%EC%BD%94%EB%93%9C%EC%BB%A8%EB%B2%A4%EC%85%98)
