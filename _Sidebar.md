@@ -23,5 +23,5 @@
 <h2>📝 Ground Rule</h2>
 <li><a href="https://github.com/likelion-fe4-js3/taing/wiki/%E2%9C%8F%EF%B8%8F%EC%BD%94%EB%93%9C%EC%BB%A8%EB%B2%A4%EC%85%98">코드컨벤션</a></li>
 <li><a href="https://github.com/likelion-fe4-js3/taing/wiki/%F0%9F%92%AC%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-(Commit-Convention)">커밋 컨벤션</a></li>
-<li><a href="https://gmlwjd9405.github.io/2017/10/28/how-to-collaborate-on-GitHub-2.html">git flow branch(forking work flow) 전략</a></li>
+<li><a href="https://gmlwjd9405.github.io/2017/10/28/how-to-collaborate-on-GitHub-2.html">git branch 전략(forking work flow)</a></li>
 </ul>
